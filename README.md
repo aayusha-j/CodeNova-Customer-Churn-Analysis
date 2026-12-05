@@ -46,13 +46,20 @@ This project uses the IBM Telco Customer Churn Dataset, containing 7,043 custome
 
 ## Visualizations
 
-The project includes the following visualizations:
+### 1. Customer Churn Distribution
+![Customer Churn Distribution](customer_churn_distribution.png)
 
-- Customer Churn Distribution
-- Customer Churn by Contract Type
-- Customer Tenure Distribution
-- Monthly Charges Distribution by Churn
-- Feature Correlation Heatmap
+### 2. Customer Churn by Contract Type
+![Customer Churn by Contract Type](contract_wise_churn.png)
+
+### 3. Customer Tenure Distribution
+![Customer Tenure Distribution](customer_tenure_distribution.png)
+
+### 4. Monthly Charges Distribution by Churn
+![Monthly Charges Distribution](monthly_charges_distribution.png)
+
+### 5. Feature Correlation Heatmap
+![Feature Correlation Heatmap](correlation_heatmap.png)
 
 ## Key Findings
 
