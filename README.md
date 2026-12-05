@@ -7,6 +7,7 @@ Customer Churn Analysis is a data analytics project that identifies patterns and
 
 This project uses the IBM Telco Customer Churn Dataset containing 7,043 customer records and 21 columns.
 
+
 ## Objectives
 - Analyze customer churn patterns.
 - Identify factors affecting customer retention.
